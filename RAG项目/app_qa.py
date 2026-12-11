@@ -3,7 +3,7 @@ from rag import RagService
 import config_data as config
 
 # 标题
-st.title("开黑群智能助手")
+st.title("智能助手")
 # 分隔符
 st.divider()
 
